@@ -64,5 +64,156 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Agent Messenger is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://messengeragent.dev/
+Agent Messenger (messengeragent.dev) lets you chat on WhatsApp, Telegram, Facebook Messenger and LinkedIn from one dashboard, and connect an AI agent such as Claude, ChatGPT, Cursor or Codex to a real WhatsApp number over the Model Context Protocol (remote MCP server with OAuth sign-in). Agents can read, search and, when allowed, send messages under read, manage and send scopes, with every read recorded on an audit log. A REST API at https://messengeragent.dev/api/v1 with an OpenAPI description, webhooks and an embeddable chat covers the same channels for developers.
+
+**Areas:** Company · Messaging · WhatsApp · Telegram · LinkedIn · Facebook Messenger · MCP · AI Agents · Chat
+
+## Agent Messenger on APIs.io
+
+Everything profiled for Agent Messenger is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/messengeragent-dev/](https://apis.io/providers/messengeragent-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [Agent Messenger MCP Server](https://apis.io/apis/messengeragent-dev/agent-messenger-mcp/) — Remote Model Context Protocol server with OAuth sign-in that connects AI agents (Claude, ChatGPT, Cursor, Codex) to a WhatsApp number, as documented on the…
+- [Agent Messenger Account setup API](https://apis.io/apis/messengeragent-dev/messengeragent-dev-account-setup-api/) — The Account setup API from Agent Messenger, for account setup.
+- [Agent Messenger Accounts API](https://apis.io/apis/messengeragent-dev/messengeragent-dev-accounts-api/) — The Accounts API from Agent Messenger, for accounts.
+- [Agent Messenger Contacts API](https://apis.io/apis/messengeragent-dev/messengeragent-dev-contacts-api/) — The Contacts API from Agent Messenger, for contacts.
+- [Agent Messenger Conversations API](https://apis.io/apis/messengeragent-dev/messengeragent-dev-conversations-api/) — The Conversations API from Agent Messenger, for conversations.
+- [Agent Messenger Embedding API](https://apis.io/apis/messengeragent-dev/messengeragent-dev-embedding-api/) — The Embedding API from Agent Messenger, for embedding.
+- [Agent Messenger Messages API](https://apis.io/apis/messengeragent-dev/messengeragent-dev-messages-api/) — The Messages API from Agent Messenger, for messages.
+- [Agent Messenger Webhooks API](https://apis.io/apis/messengeragent-dev/messengeragent-dev-webhooks-api/) — The Webhooks API from Agent Messenger, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Agent Messenger Agentic Access](https://apis.io/agentic-access/messengeragent-dev/messengeragent-dev-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ApiCreateAccountRequest](https://apis.io/schemas/messengeragent-dev/messengeragent-dev-api-create-account-request/)
+- [ApiEmbed](https://apis.io/schemas/messengeragent-dev/messengeragent-dev-api-embed/)
+- [ApiSendResult](https://apis.io/schemas/messengeragent-dev/messengeragent-dev-api-send-result/)
+- [ApiSetWebhookRequest](https://apis.io/schemas/messengeragent-dev/messengeragent-dev-api-set-webhook-request/)
+- [ApiStartAuthenticationRequest](https://apis.io/schemas/messengeragent-dev/messengeragent-dev-api-start-authentication-request/)
+- [ApiWebhookStatus](https://apis.io/schemas/messengeragent-dev/messengeragent-dev-api-webhook-status/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Messengeragent Dev Context](https://apis.io/jsonld/messengeragent-dev/messengeragent-dev-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Agent Messenger Operationids Overlay](https://apis.io/overlays/messengeragent-dev/messengeragent-dev-operationids-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agent Messenger API Rules](https://apis.io/rules/messengeragent-dev/messengeragent-dev-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Agent Messenger Authentication](https://apis.io/security/messengeragent-dev/messengeragent-dev-authentication/)
+- [Agent Messenger Domain Security](https://apis.io/security/messengeragent-dev/messengeragent-dev-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Agent Messenger Scopes](https://apis.io/scopes/messengeragent-dev/messengeragent-dev-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Agent Messenger Plans Pricing](https://apis.io/plans/messengeragent-dev/messengeragent-dev-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Agent Messenger Rate Limits](https://apis.io/rate-limits/messengeragent-dev/messengeragent-dev-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://messengeragent.dev/)
+- [Documentation](https://messengeragent.dev/api-docs)
+- [Getting started](https://messengeragent.dev/agents)
+- [API reference](https://messengeragent.dev/api-docs)
+- [Pricing](https://messengeragent.dev/#pricing)
+- [Sign up](https://messengeragent.dev/login?mode=register)
+- [Support](https://messengeragent.dev/support)
+- [Blog](https://messengeragent.dev/blog)
+- [Terms of service](https://messengeragent.dev/terms)
+- [Privacy policy](https://messengeragent.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 62.9** — strong · rubric 0.27.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 60.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 36.3 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 73.2 |
+
+**Agent readiness 56.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/messengeragent-dev/](https://apis.io/providers/messengeragent-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Agent Messenger: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/messengeragent-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
